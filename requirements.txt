@@ -1,0 +1,10 @@
+mujoco==3.17.0
+numpy==2.5.4
+matplotlib==3.11.2
+scipy==1.18.1
+sympy==1.14.0
+# para gravar vídeos dos cenários:
+pillow==13.0.0
+imageio[ffmpeg]==2.38.1
+imageio-ffmpeg==0.7.0
+# Versões testadas com Python 3.12 (64 bits).
